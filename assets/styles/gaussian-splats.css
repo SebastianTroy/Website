@@ -1,0 +1,7 @@
+/* Rounded, so the black pictures sit well on the light theme too */
+.splat {
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+    border-radius: 8px;
+}

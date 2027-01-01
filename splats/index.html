@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explore in 3D | TroyDev</title>
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<script src="../assets/scripts/shared.js"></script>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="viewer.js"></script>
+</head>
+<body>
+<canvas id="view" tabindex="0" aria-label="3D scene"></canvas>
+<p id="status" role="status">Loading…</p>
+<a id="back" href="../gaussian-splats.html">Back to Gaussian Splats</a>
+<details id="panel" open>
+<summary>Controls</summary>
+<p class="mouse">Drag to look. W A S D to move, E and Q for up and down, Shift for faster.</p>
+<p class="touch">Drag to look. Drag with two fingers to move.</p>
+<p id="stats"></p>
+<button id="home" type="button">Back to start</button>
+</details>
+</body>
+</html>

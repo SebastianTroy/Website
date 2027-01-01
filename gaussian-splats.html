@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta property="og:site_name" content="TroyDev">
+        <meta property="og:description" content="Site for my personal projects">
+        <meta property="og:type" content="website">
+        <meta property="og:locale" content="en_GB">
+
+        <title>Gaussian Splats | TroyDev</title>
+
+        <link rel="icon" type="image/x-icon" href="assets/icons/logo.png">
+        <link rel="stylesheet" href="assets/fonts/fonts.css">
+        <link rel="stylesheet" href="assets/styles/shared.css">
+        <link rel="stylesheet" href="assets/styles/toolbar.css">
+        <link rel="stylesheet" href="assets/styles/gaussian-splats.css">
+        <script src="assets/scripts/shared.js"></script>
+        <script src="assets/scripts/toolbar.js"></script>
+    </head>
+    <body>
+        <div class="toolbar">
+            <div class="toolbar_content">
+                <a class="toolbar_logo" href="index.html"></a>
+                <input type="checkbox" id="toolbar_hamburger_menu" style="display: none;">
+                <label for="toolbar_hamburger_menu" class="toolbar_buttons_toggle"></label>
+                <div class="toolbar_buttons_container">
+                    <a class="toolbar_button" href="index.html">Projects</a>
+                    <hr class="toolbar_button_spacer">
+                    <a class="toolbar_button" href="recipes.html">Recipes</a>
+                    <hr class="toolbar_button_spacer">
+                    <a class="toolbar_button" href="contact.html">Contact</a>
+                </div>
+            </div>
+        </div>
+        <div class="content">
+            <h2>Gaussian Splats</h2>
+            <div class="box">
+                <div class="text">A Gaussian splat is a 3D scene made from ordinary video. Instead of solid surfaces, it's built from hundreds of thousands of soft, coloured blobs, each one placed, stretched and tinted by comparing the scene with the video until the two match.</div>
+                <div class="text">These are all filmed with a 360° camera, and built on my own PC.</div>
+            </div>
+            <div class="pair">
+                <div>
+                    <a class="image_link" href="splats/?scene=christmas-tree" title="Explore in 3D">
+                        <picture><source srcset="assets/images/gaussian-splats/christmas-tree.webp" media="(prefers-reduced-motion: reduce)"><img class="splat" src="assets/images/gaussian-splats/christmas-tree.gif" width="480" height="640" alt="A decorated Christmas tree turning slowly against a black background, with a Santa on top and a Stitch toy sitting at its foot"></picture>
+                    </a>
+                </div>
+                <div class="box">
+                    <h3>Christmas Tree</h3>
+                    <div class="text">A friend's tree, with Santa on top and Stitch sitting at its foot. The camera went round the tree, then in among the branches to catch the decorations up close.</div>
+                    <table class="controls_table">
+                        <tr><td>Filmed</td><td>30 December 2026</td></tr>
+                        <tr><td>Video</td><td>Just under 6 minutes</td></tr>
+                        <tr><td>Splats</td><td>494,665</td></tr>
+                    </table>
+                    <a class="more_info_button" href="splats/?scene=christmas-tree">Explore in 3D</a>
+                    <div class="small_text">The 3D tree is a download of around 10 MB, or 4 MB on phones and tablets.</div>
+                </div>
+            </div>
+            <hr class="section_end">
+        </div>
+        <div class="footer">
+            <div class="footer_content">
+                <button class="theme_toggle js_enabled_only" type="button">
+                    <svg class="theme_toggle_sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v2.5M12 20v2.5M1.5 12h2.5M20 12h2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg>
+                    <svg class="theme_toggle_moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a7 7 0 0 0 11 11z"/></svg>
+                </button>
+                <div class="small_text">Copyright © 2026 TroyDev - All Rights Reserved.</div>
+                <input type="checkbox" id="toolbar_hamburger_menu" style="display: none;">
+                <label for="toolbar_hamburger_menu" class="toolbar_buttons_toggle"></label>
+                <div class="toolbar_buttons_container" style="flex-direction: row;">
+                    <a class="toolbar_button" href="index.html">Projects</a>
+                    <hr>
+                    <a class="toolbar_button" href="recipes.html">Recipes</a>
+                    <hr>
+                    <a class="toolbar_button" href="contact.html">Contact</a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

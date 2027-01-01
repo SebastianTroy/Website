@@ -1,0 +1,27 @@
+:root { color-scheme: dark; --back: #14161a; --text: #f2f2f2; --panel: #000c; }
+@media (prefers-color-scheme: light) { :root:not([data-theme]) { color-scheme: light; --back: #f4f2ee; --text: #1a1a1a; --panel: #fffd; } }
+/* The website's theme toggle */
+:root[data-theme="light"] { color-scheme: light; --back: #f4f2ee; --text: #1a1a1a; --panel: #fffd; }
+* { box-sizing: border-box; }
+body { margin: 0; overflow: hidden; background: var(--back); color: var(--text); font: 1rem/1.4 Lusitana, Georgia, serif; }
+canvas { display: block; width: 100vw; height: 100dvh; touch-action: none; }
+#status, #panel { position: fixed; margin: 0; padding: .4rem .7rem; border-radius: .3rem; background: var(--panel); }
+#status { top: 50%; left: 50%; transform: translate(-50%, -50%); }
+#status:empty { display: none; }
+#back { position: fixed; left: 1rem; top: 1rem; padding: .5rem .8rem; border-radius: .3rem; background: var(--panel); color: inherit; font: 600 1rem Lato, sans-serif; }
+#panel { left: 1rem; bottom: 1rem; max-width: min(26rem, 100vw - 2rem); padding: 0; }
+#panel > :not(summary) { margin: 0 .7rem .6rem; }
+summary { padding: .6rem .7rem; font: 600 1rem Lato, sans-serif; cursor: pointer; }
+.touch { display: none; }
+@media (pointer: coarse) { .touch { display: block; } .mouse { display: none; } }
+#stats { font-variant-numeric: tabular-nums; }
+#home { padding: .4rem .7rem; border: 1px solid; border-radius: .3rem; background: none; color: inherit; font: 600 1rem Lato, sans-serif; cursor: pointer; }
+#marking { position: fixed; right: 1rem; top: 1rem; width: min(22rem, 100vw - 2rem); max-height: calc(100dvh - 2rem); overflow: auto; padding: .7rem; border-radius: .3rem; background: var(--panel); }
+#marking h2 { margin: 0; font: 600 1.1rem Lato, sans-serif; }
+#marking p, #marking fieldset { margin: .5rem 0; }
+#marking fieldset { border: 1px solid; border-radius: .3rem; }
+#marking fieldset label { display: block; }
+#marking button { padding: .2rem .5rem; border: 1px solid; border-radius: .3rem; background: none; color: inherit; font: 600 .9rem Lato, sans-serif; cursor: pointer; }
+#marking button:disabled { opacity: .5; cursor: default; }
+.mark-label { position: fixed; left: 0; top: 0; padding: .1rem .4rem; border: 2px solid; border-radius: .3rem; background: var(--back); color: var(--text); font: 600 .9rem Lato, sans-serif; cursor: pointer; }
+.mark-label[aria-pressed="true"] { background: var(--text); color: var(--back); }
